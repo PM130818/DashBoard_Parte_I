@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Datos - Parte I del Proyecto</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="dashboard-container">
+        <header class="dashboard-header">
+            <h1>Central de Growth</h1>
+        </header>
+
+        <nav class="dashboard-nav">
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Métricas</a></li>
+                <li><a href="#">Informes</a></li>
+                <li><a href="#">Ajustes</a></li>
+            </ul>
+        </nav>
+
+        <main class="dashboard-main">
+            <section class="metrics-cards">
+                <!-- Las tarjetas de métricas se generarán aquí -->
+            </section>
+
+            <section class="data-table-section">
+                <h2>Seguimiento de Transacciones</h2>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>ID Campaña</th>
+                            <th>Plataforma</th>
+                            <th>Lanzamiento</th>
+                            <th>Inversión</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Las filas de la tabla se generarán aquí -->
+                    </tbody>
+                </table>
+            </section>
+
+            <section class="chart-section">
+                <h2>Performance</h2>
+                <div class="chart-container">
+                    <canvas id="marketingChart"></canvas>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

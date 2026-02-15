@@ -1,0 +1,42 @@
+{
+    "metrics": [
+        {
+            "title": "Meta del Mes",
+            "value": "$2,000"
+        },
+        {
+            "title": "Frase del Mes",
+            "value": "Paso a Paso."
+        },
+        {
+            "title": "Dólar del Día",
+            "value": "388.00 Bs"
+        }
+    ],
+    "transactions": [
+        {
+            "id": "mkt_254",
+            "product": "Instagram Ads",
+            "date": "2026-02-01",
+            "amount": 130.00
+        },
+        {
+            "id": "mkt_435",
+            "product": "TikTok",
+            "date": "2026-02-05",
+            "amount": 180.00
+        },
+        {
+            "id": "mkt_657",
+            "product": "X",
+            "date": "2026-02-07",
+            "amount": 200.00
+        },
+        {
+            "id": "mkt_889",
+            "product": "Facebook",
+            "date": "2026-02-10",
+            "amount": 80.00
+        }
+    ]
+}
